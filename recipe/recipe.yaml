@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-core
-  version: "1.9.3"
+  version: "1.9.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langchain_core-${{ version }}.tar.gz
-  sha256: a92523cb5010380be076003aab4c08639a420197c9a4a76e120b08d4c5a5dcd6
+  sha256: 024eab72cff607554e5e4ac87d06459c92124c60a17c0f6626a43258f36c3a29
 
 build:
   number: 0
