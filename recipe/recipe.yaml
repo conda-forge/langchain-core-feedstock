@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-core
-  version: "1.9.5"
+  version: "1.9.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langchain_core-${{ version }}.tar.gz
-  sha256: 85b500f1b685dcd2999b4a34e5764d46f2bcd51c8c1266e1157f61dc8169b7a2
+  sha256: da9ae579615a3b4fc03f98d8df7be08d5889efad06a08eb9fc96ab2020fb62ec
 
 build:
   number: 0
@@ -29,12 +29,13 @@ requirements:
     - typing_extensions >=4.7.0
     - python >=${{ python_min }},<4.0
     - pydantic >=2.7.4,<3.0.0
-    - langsmith >=0.14.9,<1.0.0
+    - langsmith >=0.16.12,<1.0.0
     - tenacity !=8.4.0,>=8.1.0
     - jsonpatch >=1.33.0
     - pyyaml >=5.3.0
     - packaging >=23.2.0
     - certifi >=2026.10.19
+    - jsonpointer >=1.9
   run_constraints:
     - jinja2 >=3.0.0,<4.0.0
 
